@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>การลบข้อมูลผู้ใช้ — เขตต้องสงสัย Studio (Data Deletion)</title>
+  <style>
+    :root { color-scheme: dark; }
+    body {
+      margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Noto Sans Thai", "Segoe UI", sans-serif;
+      background: #0b0f17; color: #f1f5f9; line-height: 1.75;
+    }
+    main { max-width: 780px; margin: 0 auto; padding: 48px 24px 72px; }
+    h1 { color: #f5b742; margin: 0 0 8px; font-size: 1.85rem; }
+    h2 { color: #fca5a5; margin-top: 32px; font-size: 1.25rem; border-bottom: 1px solid #1e293b; padding-bottom: 6px; }
+    .meta { color: #94a3b8; font-size: 0.92rem; margin-bottom: 28px; }
+    .card {
+      background: #111827; border: 1px solid #1f2937; border-radius: 10px;
+      padding: 18px 20px; margin: 18px 0;
+    }
+    a { color: #60a5fa; }
+    ol, ul { padding-left: 22px; }
+    hr { border: none; border-top: 1px solid #1e293b; margin: 36px 0; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>ขั้นตอนการลบข้อมูลผู้ใช้ (User Data Deletion)</h1>
+    <p class="meta">แอปพลิเคชัน: <strong>เขตต้องสงสัย Studio (KhetTongSongsai Studio)</strong> · อัปเดตล่าสุด: 22 ธันวาคม 2026</p>
+
+    <div class="card">
+      แอปนี้ไม่เก็บข้อมูลส่วนบุคคลของผู้ชมหรือบุคคลภายนอกบนเซิร์ฟเวอร์ใดๆ มีเพียง OAuth Token ของเจ้าของช่อง/เพจที่ใช้สำหรับเผยแพร่วิดีโอของตนเองเท่านั้น
+    </div>
+
+    <h2>วิธีเพิกถอนสิทธิ์และลบข้อมูลด้วยตนเอง (มีผลทันที)</h2>
+    <ol>
+      <li><strong>Facebook:</strong> ไปที่ <a href="https://www.facebook.com/settings?tab=business_tools">Settings → Business Integrations</a> เลือก <strong>KhetTongSongsai Studio</strong> แล้วกด <strong>Remove</strong></li>
+      <li><strong>Google / YouTube:</strong> ไปที่ <a href="https://myaccount.google.com/permissions">Google Account Permissions</a> เลือก <strong>เขตต้องสงสัย Studio</strong> แล้วกด <strong>Delete all connections / Remove Access</strong></li>
+      <li><strong>ไฟล์ Token ในเครื่อง:</strong> ลบไฟล์ <code>.secrets/youtube_token.json</code>, <code>.secrets/facebook_token.json</code> และ <code>published_ledger.json</code> ออกจากระบบ</li>
+    </ol>
+
+    <h2>การยื่นคำขอลบข้อมูลทางอีเมล</h2>
+    <p>
+      หากต้องการยืนยันการลบข้อมูลที่เกี่ยวข้องเพิ่มเติม สามารถส่งอีเมลพร้อมหัวข้อ <strong>"Data Deletion Request — KhetTongSongsai Studio"</strong>
+      มาที่ <a href="mailto:at.pk.job152@gmail.com">at.pk.job152@gmail.com</a> ระบบจะดำเนินการและตอบกลับภายใน 7 วันทำการ
+    </p>
+
+    <hr />
+
+    <h2>English Summary</h2>
+    <p>
+      <strong>KhetTongSongsai Studio</strong> does not collect or store external user personal data on any public server.
+      Only owner-authorized OAuth tokens are stored locally with restricted permissions for Page/Channel video publishing.
+      To revoke access and remove stored tokens immediately, remove the app in
+      <a href="https://www.facebook.com/settings?tab=business_tools">Facebook Business Integrations</a> or
+      <a href="https://myaccount.google.com/permissions">Google Account Permissions</a>, or email
+      <a href="mailto:at.pk.job152@gmail.com">at.pk.job152@gmail.com</a>.
+      See also our <a href="./privacy.html">Privacy Policy</a>.
+    </p>
+  </main>
+</body>
+</html>
